@@ -2,6 +2,4 @@ Do not criticize (condemn or complain); instead, reward good deeds (god himself 
 
 Give honest (not fake for own benefit) appreciation. Boost self-esteem. 
 
-Ask what the other person wants.
-
-Arouse interest in others about your work.
+Ask what the other person wants. Arouse interest in others about your work in their terms.
