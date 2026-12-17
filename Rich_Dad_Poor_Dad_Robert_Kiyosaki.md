@@ -15,14 +15,19 @@ Work to learn new subjects, acquire knowledge; do not work for money
 **In company, you need to learn this**
 
 Management of cash flow 
+
 Management of systems 
+
 Management of peoples
 
 **next**
 
 Accounting
+
 Investment 
+
 Market understand 
+
 The law
 
 **next**
