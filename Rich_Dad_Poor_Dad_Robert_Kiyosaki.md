@@ -12,7 +12,7 @@ Invent money (do not set a back you have if you do not have any money; try to un
 
 Work to learn new subjects, acquire knowledge; do not work for money
 
-**In company, you need to learn this**
+**In company, you need to learn this (key business management skills)**
 
 Management of cash flow 
 
@@ -20,7 +20,7 @@ Management of systems
 
 Management of peoples
 
-**next**
+**four pillars of financial intelligence**
 
 Accounting
 
@@ -30,7 +30,7 @@ Market understand
 
 The law
 
-**next**
+**Getting started**
 
 1.  Find a reason greater than reality
 2.  Make daily choices
