@@ -21,3 +21,17 @@ Talk in terms of the other person's interests
 Do unto others as you would have others do unto you. Give unto others as you would have others give unto you.
 
 Sincere heartfelt appreciation
+
+**In a nutshell, six ways to make people like you** 
+
+**Principle one:** become genuinely interested in other people. 
+
+**Principle two:** smile. 
+
+**Principle three:** remember that a person's name is to that person the sweetest and most important sound in any language.
+
+**Principle four:** be a good listener; encourage others to talk about themselves. 
+
+**Principle five:** Talk in terms of the other person's interests. 
+
+**Principle six:** Make the other person feel important, and do it sincerely
