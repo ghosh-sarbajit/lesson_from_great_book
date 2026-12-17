@@ -1,4 +1,4 @@
-**6 Principles to become rich:**
+# **6 Principles to become rich:**
 
 The rich do not work for money; money works for them
 
@@ -12,7 +12,7 @@ Invent money (do not set a back you have if you do not have any money; try to un
 
 Work to learn new subjects, acquire knowledge; do not work for money
 
-**In company, you need to learn this (key business management skills)**
+# **In company, you need to learn this (key business management skills)**
 
 Management of cash flow 
 
@@ -20,7 +20,7 @@ Management of systems
 
 Management of peoples
 
-**four pillars of financial intelligence**
+# **Four pillars of financial intelligence**
 
 Accounting
 
@@ -30,7 +30,7 @@ Market understand
 
 The law
 
-**Getting started**
+# **Getting started**
 
 1.  Find a reason greater than reality
 2.  Make daily choices
