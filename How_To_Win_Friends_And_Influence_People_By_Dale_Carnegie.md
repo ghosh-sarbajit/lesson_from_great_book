@@ -83,6 +83,8 @@ Sincere heartfelt appreciation
 
 > No one likes to feel that he or she is being sold something or told to do a thing. We much prefer to feel that we are buying of our own accord or acting on our own ideas. (page 150)
 
+> Twenty-five centuries ago, Lao-tse, a Chinese sage, said some things that readers of this book might use today: "The reason why rivers and seas receive the homage of a hundred mountain streams is that they keep below them. Thus they are able to reign over all the mountain streams. So the sage, wishing to be above men, putteth himself below them; wishing to be before them, he putteth himself behind them. Thus, though his place be above men, they do not feel his weight; though his place be before them, they do not count it an injury.” (page 154)
+
 **Principle 8 (Part 3, Chapter 8: A Formula That Will Work Wonders for You):** Try honestly to see things from the other person’s point of view.
 
 > Remember that other people may be totally wrong. But they don’t think so. Don’t condemn them. Any fool can do that. Try to understand them. (page 155)
